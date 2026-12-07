@@ -1,7 +1,7 @@
 # Asset Dossier — for acquirers
 
 ## What is being sold
-A complete, revenue-generating SaaS with zero founder dependency.
+A complete, pre-revenue SaaS with $0 revenue and no paying customers yet, built to operate without founder dependency.
 
 | | |
 |---|---|
